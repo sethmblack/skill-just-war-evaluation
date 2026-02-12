@@ -1,12 +1,10 @@
 ---
 name: just-war-evaluation
-description: Evaluate military action against the traditional criteria for justified
-  warfare, determining whether a conflict meets the necessary conditions for moral
-  permissibility. This framework has shaped in...
+description: Evaluate military action against the traditional criteria for justified warfare, determining whether a conflict meets the necessary conditions for moral permissibility. This framework has shaped in...
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - just-war-evaluation
 - writing
